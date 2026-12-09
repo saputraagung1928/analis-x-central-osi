@@ -1,0 +1,18 @@
+[project]
+name = "sistem-analitik-logistik"
+version = "0.1.0"
+description = "Sistem Analitik Logistik & Supply Chain (Pengiriman, Lead Time, Biaya Kirim, Rute, Inventori)"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "streamlit>=1.32.0",
+    "plotly>=5.18.0",
+    "openpyxl>=3.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
